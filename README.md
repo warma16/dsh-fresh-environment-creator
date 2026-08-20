@@ -3,6 +3,7 @@
 One command to spin up a clean, fully-isolated dsh profile for agent experiments and plugin development.
 
 ---
+[中文](./README.zh-CN.md)
 
 ## Why this exists
 
