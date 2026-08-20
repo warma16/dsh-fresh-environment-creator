@@ -46,5 +46,13 @@
   "publishConfig": {
     "access": "public"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/warma16/dsh-fresh-environment-creator.git"
+  },
+  "homepage": "https://github.com/warma16/dsh-fresh-environment-creator#readme",
+  "bugs": {
+    "url": "https://github.com/warma16/dsh-fresh-environment-creator/issues"
+  }
 }
