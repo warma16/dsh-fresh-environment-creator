@@ -22,7 +22,7 @@ const PROFILE_ROOT = '# dsh profile root - composition is patch layers.' + Strin
 /**
  * Scaffold a fully-isolated fresh dsh profile under $DSH_HOME/profiles/<name>.
  *
- * Produces, on the reference of `profiles/arktrans-exp`:
+ * Produces, on the reference of `profiles/exp`:
  *   - cordis.patch.yml       per-profile id-targeted overrides (settings file,
  *                            credentials file, web port, storages root, sessions root)
  *   - settings.yaml          per-profile user settings incl. default agent preset

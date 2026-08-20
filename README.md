@@ -17,7 +17,7 @@ build plugins from the same clean base.
 ## What it does
 
 dsh-fresh <name> generates a fresh, fully-isolated dsh profile isomorphic to the reference profile
-profiles/arktrans-exp. Five things belong to the profile alone:
+profiles/exp. Five things belong to the profile alone:
 
 1. settings.yaml and .credentials.yaml resolve only from this profile own documents (no shared global copies);
 2. workspace, message feedback, and projection-cache records live only under this profile storages directory;

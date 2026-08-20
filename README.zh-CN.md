@@ -17,7 +17,7 @@
 
 ## 它能做什么
 
-dsh-fresh <name> 生成一个与参考 profile profiles/arktrans-exp 完全同构的全新 dsh profile，做到五个
+dsh-fresh <name> 生成一个与参考 profile profiles/exp 完全同构的全新 dsh profile，做到五个
 「只属于自己」：
 
 1. settings.yaml 与 .credentials.yaml 只读本 profile 自己的文档（不再共享全局一份）；
