@@ -1,0 +1,3 @@
+name: Code No-Skill
+description: code 预设的无技能变体——不扫描任何 skills 文件夹、无技能目录；其余能力与 code 一致。
+order: 5

@@ -1,0 +1,50 @@
+{
+  "name": "@ocero/dsh-fresh-environment-creator",
+  "version": "1.0.0",
+  "description": "Scaffold a fully-isolated fresh dsh profile for agent experiments and plugin development (modeled on profiles/arktrans-exp): own settings/credentials/storage/sessions, empty skill catalog, and the code-noskill preset.",
+  "main": "index.js",
+  "bin": {
+    "dsh-fresh": "./cli.js",
+    "dsh-fresh-environment-creator": "./cli.js"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib",
+    "templates",
+    "test",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "dsh",
+    "profile",
+    "isolation",
+    "scaffold",
+    "sandbox",
+    "environment",
+    "skills",
+    "agent",
+    "plugin",
+    "npx",
+    "experiment"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "preferGlobal": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {}
+}
